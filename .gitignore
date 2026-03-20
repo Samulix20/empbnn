@@ -1,0 +1,16 @@
+# Output folders
+Model
+Data
+Code
+Predictions
+
+# Notebooks
+*.ipynb
+
+# Python env folders
+__pycache__
+pyenv
+
+# Tmp/Log Files
+*.log
+*.csv
